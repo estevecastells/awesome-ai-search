@@ -70,6 +70,7 @@ Platforms that measure how AI engines mention and cite a brand, often with compe
 - [Daydream](https://www.withdaydream.com/) - AI visibility optimization focused on content discoverability.
 - [Epovest](https://epovest.com/) - Prompt monitoring across ChatGPT, Claude, Gemini, Perplexity, Mistral and Grok, with every answer archived and dated alongside the sources it cited.
 - [Evertune](https://www.evertune.ai/) - Publisher-influence and model-output benchmarking through its AI Brand Index.
+- [Fenn.sh](https://fenn.sh/) - Answer-engine visibility checks across ChatGPT, Claude, Gemini, Perplexity and Grok, with competitor share and a site fix list ranked by impact.
 - [Gauge](https://www.withgauge.com/) - Prompt monitoring with competitor comparisons and analytics integration.
 - [Geneo](https://geneo.app/) - Cross-platform monitoring with prompt history and citation logging.
 - [Goodie AI](https://higoodie.com/) - GEO monitoring, analysis and optimization workflows.
