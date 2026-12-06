@@ -200,6 +200,7 @@ The [AI Search API and MCP Benchmark](benchmarks/api-mcp-benchmark.md) compares 
 
 ### Industry Reports
 
+- [AI Crawler Access and llms.txt Across 105 Developer-Tool Sites (2026)](https://devtune.ai/dev-tools-ai-crawler-access) - December 2026 live study of robots.txt, llms.txt, llms-full.txt and Markdown support across 105 developer-tool sites using RFC 9309 parsing; 0 of 103 block AI search fetchers at the root, 80 of 103 serve llms.txt and 54 of 104 homepages return Markdown on request.
 - [AI Crawler Statistics 2026](https://www.stackscan.com/blog/ai-crawler-statistics) - September 2026 census of AI crawler blocking across 151.6 million live websites, with published methodology; 6.9% of sites with a robots.txt block GPTBot, rising to 23.0% behind Cloudflare against 1.5% elsewhere.
 - [CitedIndex Reports & Data](https://citedindex.com/blog/reports/) - Vendor-directory-derived censuses covering pricing, engine coverage, API and MCP availability, and published methodology.
 - [LLM Pulse Data Studies](https://llmpulse.ai/data-studies) - Aggregate studies of how brands and sources appear across AI engines.
