@@ -160,6 +160,7 @@ Measure visits and conversions referred by AI assistants. First-party citation r
 - [Google Analytics 4](https://analytics.google.com/) - Track AI referral traffic with channel and source segmentation.
 - [LLM Pulse AI Traffic](https://llmpulse.ai/features/web-analytics-integration) - Connects AI-referred sessions, conversions and revenue with visibility reporting.
 - [Similarweb Gen AI Intelligence](https://support.similarweb.com/hc/en-us/articles/33578937922973-Using-Gen-AI-Intelligence) - Measures brand visibility, citations, competitors and AI-referred traffic.
+- [Wildcard](https://trywildcard.ai/) - Detects AI agents visiting a B2B website and shows which parts of the site each AI agent views.
 
 ## APIs and MCP Servers
 
