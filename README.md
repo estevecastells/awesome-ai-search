@@ -204,6 +204,7 @@ The [AI Search API and MCP Benchmark](benchmarks/api-mcp-benchmark.md) compares 
 - [CitedIndex Reports & Data](https://citedindex.com/blog/reports/) - Vendor-directory-derived censuses covering pricing, engine coverage, API and MCP availability, and published methodology.
 - [LLM Pulse Data Studies](https://llmpulse.ai/data-studies) - Aggregate studies of how brands and sources appear across AI engines.
 - [llms.txt Statistics 2026](https://www.stackscan.com/blog/llms-txt-statistics) - September 2026 census of llms.txt adoption across 151.6 million live websites, with published methodology; 11.8% serve the file and 723,109 carry a directive that appears in no specification.
+- [Seonix AI Crawlers in robots.txt](https://seonix.ai/research/ai-bots-robots-txt) - November 2026 study of robots.txt on 14,318 of the 16,220 websites requested, with published methodology; 12.2% block at least one AI training bot by name and 2.3% block a bot behind AI search or answers.
 
 ## Newsletters and Blogs
 
