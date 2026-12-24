@@ -183,6 +183,7 @@ The [AI Search API and MCP Benchmark](benchmarks/api-mcp-benchmark.md) compares 
 
 ## Datasets and Benchmarks
 
+- [AI Crawlers, /llms.txt and /pricing.md Benchmark 2026](https://github.com/verpeak/ai-crawlers-benchmark-2026) - Read-only HTTP audit datasets (CSV and JSON) covering 100 global brands, 15 GEO vendors and 25 Indian D2C and agency domains, published under CC BY 4.0.
 - [China AI Visibility Benchmark 2026](https://github.com/David88666/china-ai-visibility-benchmark) - Aggregate results and a bilingual 42-question prompt panel across six Chinese assistants, published under CC BY 4.0.
 - [GEO-bench](https://github.com/GEO-optim/GEO) - Benchmark released with the original GEO paper.
 
