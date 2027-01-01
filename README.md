@@ -183,6 +183,7 @@ The [AI Search API and MCP Benchmark](benchmarks/api-mcp-benchmark.md) compares 
 
 ## Datasets and Benchmarks
 
+- [ChatGPT Answers About Local Businesses](https://tokino.ai/study/classroom) - CC BY 4.0 CSV of 1,898 ChatGPT local-business answer-count rows collected December 23–28, 2026, with 12 documented columns and five question wordings.
 - [China AI Visibility Benchmark 2026](https://github.com/David88666/china-ai-visibility-benchmark) - Aggregate results and a bilingual 42-question prompt panel across six Chinese assistants, published under CC BY 4.0.
 - [GEO-bench](https://github.com/GEO-optim/GEO) - Benchmark released with the original GEO paper.
 
