@@ -186,6 +186,8 @@ The [AI Search API and MCP Benchmark](benchmarks/api-mcp-benchmark.md) compares 
 - [China AI Visibility Benchmark 2026](https://github.com/David88666/china-ai-visibility-benchmark) - Aggregate results and a bilingual 42-question prompt panel across six Chinese assistants, published under CC BY 4.0.
 - [GEO-bench](https://github.com/GEO-optim/GEO) - Benchmark released with the original GEO paper.
 
+- [Tokino ChatGPT Local Business Counts](https://tokino.ai/study) - Counts of sampled Google Maps listings named by ChatGPT across 10 US cities: 2,373 home-service listings on November 29, 2026 and [2,335 storefront listings](https://tokino.ai/study/storefront) on December 14, 2026, with methods and CSV downloads under CC BY 4.0.
+
 ## Research and Evidence
 
 ### Peer-Reviewed Research
